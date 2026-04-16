@@ -1,0 +1,519 @@
+{
+    "usuarios": {
+        "0": 0,
+        "Cairo": 0,
+        "Lyko": 0,
+        "Deta": 0,
+        "Brenno Dark": 0,
+        "Breninho": 0,
+        "Leandro": 0,
+        "Italo": 0
+    },
+    "jogos": {
+        "1": {
+            "time_a": "Brasil",
+            "time_b": "Marrocos",
+            "gols_a": null,
+            "gols_b": null,
+            "status": "pendente"
+        },
+        "2": {
+            "time_a": "Brasil",
+            "time_b": "Haiti",
+            "gols_a": null,
+            "gols_b": null,
+            "status": "pendente"
+        },
+        "3": {
+            "time_a": "Brasil",
+            "time_b": "Escocia",
+            "gols_a": null,
+            "gols_b": null,
+            "status": "pendente"
+        },
+        "4": {
+            "time_a": "Marrocos",
+            "time_b": "Haiti",
+            "gols_a": null,
+            "gols_b": null,
+            "status": "pendente"
+        },
+        "5": {
+            "time_a": "Marrocos",
+            "time_b": "Escocia",
+            "gols_a": null,
+            "gols_b": null,
+            "status": "pendente"
+        },
+        "6": {
+            "time_a": "Haiti",
+            "time_b": "Escocia",
+            "gols_a": null,
+            "gols_b": null,
+            "status": "pendente"
+        },
+        "7": {
+            "time_a": "Mexico",
+            "time_b": "Africa do sul",
+            "gols_a": null,
+            "gols_b": null,
+            "status": "pendente"
+        },
+        "8": {
+            "time_a": "Coreia do Sul",
+            "time_b": "Republica Tcheca",
+            "gols_a": null,
+            "gols_b": null,
+            "status": "pendente"
+        },
+        "9": {
+            "time_a": "Republica Tcheca",
+            "time_b": "Africa do Sul",
+            "gols_a": null,
+            "gols_b": null,
+            "status": "pendente"
+        },
+        "10": {
+            "time_a": "Mexico",
+            "time_b": "Coreia do Sul",
+            "gols_a": null,
+            "gols_b": null,
+            "status": "pendente"
+        },
+        "11": {
+            "time_a": "Africa do Sul",
+            "time_b": "Coreia do Sul",
+            "gols_a": null,
+            "gols_b": null,
+            "status": "pendente"
+        },
+        "12": {
+            "time_a": "Republica Tcheca",
+            "time_b": "Mexico",
+            "gols_a": null,
+            "gols_b": null,
+            "status": "pendente"
+        },
+        "13": {
+            "time_a": "Canada",
+            "time_b": "Bosnia",
+            "gols_a": null,
+            "gols_b": null,
+            "status": "pendente"
+        },
+        "14": {
+            "time_a": "Catar",
+            "time_b": "Suica",
+            "gols_a": null,
+            "gols_b": null,
+            "status": "pendente"
+        },
+        "15": {
+            "time_a": "Suica",
+            "time_b": "Bosnia",
+            "gols_a": null,
+            "gols_b": null,
+            "status": "pendente"
+        },
+        "16": {
+            "time_a": "Canada",
+            "time_b": "Catar",
+            "gols_a": null,
+            "gols_b": null,
+            "status": "pendente"
+        },
+        "17": {
+            "time_a": "Suica",
+            "time_b": "Canada",
+            "gols_a": null,
+            "gols_b": null,
+            "status": "pendente"
+        },
+        "18": {
+            "time_a": "Bosnia",
+            "time_b": "Catar",
+            "gols_a": null,
+            "gols_b": null,
+            "status": "pendente"
+        },
+        "19": {
+            "time_a": "EUA",
+            "time_b": "Paraguai",
+            "gols_a": null,
+            "gols_b": null,
+            "status": "pendente"
+        },
+        "20": {
+            "time_a": "Australia",
+            "time_b": "Turquia",
+            "gols_a": null,
+            "gols_b": null,
+            "status": "pendente"
+        },
+        "21": {
+            "time_a": "EUA",
+            "time_b": "Australia",
+            "gols_a": null,
+            "gols_b": null,
+            "status": "pendente"
+        },
+        "22": {
+            "time_a": "Turquia",
+            "time_b": "Paraguai",
+            "gols_a": null,
+            "gols_b": null,
+            "status": "pendente"
+        },
+        "23": {
+            "time_a": "Turquia",
+            "time_b": "EUA",
+            "gols_a": null,
+            "gols_b": null,
+            "status": "pendente"
+        },
+        "24": {
+            "time_a": "Paraguai",
+            "time_b": "Australia",
+            "gols_a": null,
+            "gols_b": null,
+            "status": "pendente"
+        },
+        "25": {
+            "time_a": "Alemanha",
+            "time_b": "Curaçao",
+            "gols_a": null,
+            "gols_b": null,
+            "status": "pendente"
+        },
+        "26": {
+            "time_a": "Costa do Marfim",
+            "time_b": "Equador",
+            "gols_a": null,
+            "gols_b": null,
+            "status": "pendente"
+        },
+        "27": {
+            "time_a": "Alemanha",
+            "time_b": "Costa do Marfim",
+            "gols_a": null,
+            "gols_b": null,
+            "status": "pendente"
+        },
+        "28": {
+            "time_a": "Equador",
+            "time_b": "Curacao",
+            "gols_a": null,
+            "gols_b": null,
+            "status": "pendente"
+        },
+        "29": {
+            "time_a": "Equador",
+            "time_b": "Alemanha",
+            "gols_a": null,
+            "gols_b": null,
+            "status": "pendente"
+        },
+        "30": {
+            "time_a": "Curacao",
+            "time_b": "Costa do Marfim",
+            "gols_a": null,
+            "gols_b": null,
+            "status": "pendente"
+        },
+        "31": {
+            "time_a": "Holanda",
+            "time_b": "Japao",
+            "gols_a": null,
+            "gols_b": null,
+            "status": "pendente"
+        },
+        "32": {
+            "time_a": "Suecia",
+            "time_b": "Tunisia",
+            "gols_a": null,
+            "gols_b": null,
+            "status": "pendente"
+        },
+        "33": {
+            "time_a": "Holanda",
+            "time_b": "Suecia",
+            "gols_a": null,
+            "gols_b": null,
+            "status": "pendente"
+        },
+        "34": {
+            "time_a": "Tunisia",
+            "time_b": "Japao",
+            "gols_a": null,
+            "gols_b": null,
+            "status": "pendente"
+        },
+        "35": {
+            "time_a": "Tunisia",
+            "time_b": "Holanda",
+            "gols_a": null,
+            "gols_b": null,
+            "status": "pendente"
+        },
+        "36": {
+            "time_a": "Japao",
+            "time_b": "Suecia",
+            "gols_a": null,
+            "gols_b": null,
+            "status": "pendente"
+        },
+        "37": {
+            "time_a": "Belgica",
+            "time_b": "Egito",
+            "gols_a": null,
+            "gols_b": null,
+            "status": "pendente"
+        },
+        "38": {
+            "time_a": "Ira",
+            "time_b": "Nova Zelandia",
+            "gols_a": null,
+            "gols_b": null,
+            "status": "pendente"
+        },
+        "39": {
+            "time_a": "Belgica",
+            "time_b": "Ira",
+            "gols_a": null,
+            "gols_b": null,
+            "status": "pendente"
+        },
+        "40": {
+            "time_a": "Nova Zelandia",
+            "time_b": "Egito",
+            "gols_a": null,
+            "gols_b": null,
+            "status": "pendente"
+        },
+        "41": {
+            "time_a": "Egito",
+            "time_b": "Ira",
+            "gols_a": null,
+            "gols_b": null,
+            "status": "pendente"
+        },
+        "42": {
+            "time_a": "Nova Zelandia",
+            "time_b": "Belgica",
+            "gols_a": null,
+            "gols_b": null,
+            "status": "pendente"
+        },
+        "43": {
+            "time_a": "Espanha",
+            "time_b": "Cabo Verde",
+            "gols_a": null,
+            "gols_b": null,
+            "status": "pendente"
+        },
+        "44": {
+            "time_a": "Arabia Saudita",
+            "time_b": "Uruguai",
+            "gols_a": null,
+            "gols_b": null,
+            "status": "pendente"
+        },
+        "45": {
+            "time_a": "Espanha",
+            "time_b": "Arabia Saudita",
+            "gols_a": null,
+            "gols_b": null,
+            "status": "pendente"
+        },
+        "46": {
+            "time_a": "Uruguai",
+            "time_b": "Cabo Verde",
+            "gols_a": null,
+            "gols_b": null,
+            "status": "pendente"
+        },
+        "47": {
+            "time_a": "Cabo Verde",
+            "time_b": "Arabia Saudita",
+            "gols_a": null,
+            "gols_b": null,
+            "status": "pendente"
+        },
+        "48": {
+            "time_a": "Uruguai",
+            "time_b": "Espanha",
+            "gols_a": null,
+            "gols_b": null,
+            "status": "pendente"
+        },
+        "49": {
+            "time_a": "Franca",
+            "time_b": "Senegal",
+            "gols_a": null,
+            "gols_b": null,
+            "status": "pendente"
+        },
+        "50": {
+            "time_a": "Iraque",
+            "time_b": "Noruega",
+            "gols_a": null,
+            "gols_b": null,
+            "status": "pendente"
+        },
+        "51": {
+            "time_a": "Franca",
+            "time_b": "Iraque",
+            "gols_a": null,
+            "gols_b": null,
+            "status": "pendente"
+        },
+        "52": {
+            "time_a": "Noruega",
+            "time_b": "Senegal",
+            "gols_a": null,
+            "gols_b": null,
+            "status": "pendente"
+        },
+        "53": {
+            "time_a": "Senegal",
+            "time_b": "Iraque",
+            "gols_a": null,
+            "gols_b": null,
+            "status": "pendente"
+        },
+        "54": {
+            "time_a": "Noruega",
+            "time_b": "Franca",
+            "gols_a": null,
+            "gols_b": null,
+            "status": "pendente"
+        },
+        "55": {
+            "time_a": "Argentina",
+            "time_b": "Argelia",
+            "gols_a": null,
+            "gols_b": null,
+            "status": "pendente"
+        },
+        "56": {
+            "time_a": "Austria",
+            "time_b": "Jordania",
+            "gols_a": null,
+            "gols_b": null,
+            "status": "pendente"
+        },
+        "57": {
+            "time_a": "Argentina",
+            "time_b": "Austria",
+            "gols_a": null,
+            "gols_b": null,
+            "status": "pendente"
+        },
+        "58": {
+            "time_a": "Jordania",
+            "time_b": "Argelia",
+            "gols_a": null,
+            "gols_b": null,
+            "status": "pendente"
+        },
+        "59": {
+            "time_a": "Jordania",
+            "time_b": "Argentina",
+            "gols_a": null,
+            "gols_b": null,
+            "status": "pendente"
+        },
+        "60": {
+            "time_a": "Argelia",
+            "time_b": "Austria",
+            "gols_a": null,
+            "gols_b": null,
+            "status": "pendente"
+        },
+        "61": {
+            "time_a": "Portugal",
+            "time_b": "RD Congo",
+            "gols_a": null,
+            "gols_b": null,
+            "status": "pendente"
+        },
+        "62": {
+            "time_a": "Uzbequistao",
+            "time_b": "Colombia",
+            "gols_a": null,
+            "gols_b": null,
+            "status": "pendente"
+        },
+        "63": {
+            "time_a": "Portugal",
+            "time_b": "Uzbequistao",
+            "gols_a": null,
+            "gols_b": null,
+            "status": "pendente"
+        },
+        "64": {
+            "time_a": "Colombia",
+            "time_b": "RD Congo",
+            "gols_a": null,
+            "gols_b": null,
+            "status": "pendente"
+        },
+        "65": {
+            "time_a": "RD Congo",
+            "time_b": "Uzbequistao",
+            "gols_a": null,
+            "gols_b": null,
+            "status": "pendente"
+        },
+        "66": {
+            "time_a": "Colombia",
+            "time_b": "Portugal",
+            "gols_a": null,
+            "gols_b": null,
+            "status": "pendente"
+        },
+        "67": {
+            "time_a": "Inglaterra",
+            "time_b": "Croacia",
+            "gols_a": null,
+            "gols_b": null,
+            "status": "pendente"
+        },
+        "68": {
+            "time_a": "Gana",
+            "time_b": "Panama",
+            "gols_a": null,
+            "gols_b": null,
+            "status": "pendente"
+        },
+        "69": {
+            "time_a": "Inglaterra",
+            "time_b": "Gana",
+            "gols_a": null,
+            "gols_b": null,
+            "status": "pendente"
+        },
+        "70": {
+            "time_a": "Panama",
+            "time_b": "Croacia",
+            "gols_a": null,
+            "gols_b": null,
+            "status": "pendente"
+        },
+        "71": {
+            "time_a": "Croacia",
+            "time_b": "Gana",
+            "gols_a": null,
+            "gols_b": null,
+            "status": "pendente"
+        },
+        "72": {
+            "time_a": "Panama",
+            "time_b": "Inglaterra",
+            "gols_a": null,
+            "gols_b": null,
+            "status": "pendente"
+        }
+    },
+    "palpites": []
+}
